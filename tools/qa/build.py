@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """把「想問林醫師」裝進詳細版，並產生送出前比對用的小型知識庫。
 
-    python3 tools/qa/build.py            # 目前開放的主題
+    python3 tools/qa/build.py            # 全部 17 個主題
 改過詳細版內容後重跑一次即可；重跑不會重複插入。
 開放新主題：在 PAGES 加上 slug，worker.js 的 PAGES 也要加。
 """
@@ -12,7 +12,8 @@ sys.path.insert(0, TOOLS)
 from voice_faq import extract
 from voice_scripts.old_aliases import ALIASES
 
-PAGES = ["anticoag", "af"]
+PAGES = ["mi", "angina", "cath", "af-intro", "af-meds", "anticoag", "af", "svt", "ep",
+         "brady", "pacemaker", "bp", "oh", "dm", "lipid", "hf", "gout"]
 
 SECTION = '''<!-- 想問林醫師 begin -->
 <section class="ask" id="ask" data-page="{slug}" hidden>
@@ -78,5 +79,7 @@ for slug in PAGES:
     write(p, s)
 
     k = kb(slug, s)
+    faqs = [o for o in k if o["h"].startswith("q")]
+    assert len(faqs) == n[0], f"{slug}：問答 {len(faqs)} 則，錨點 {n[0]} 個，對不上"
     write(os.path.join(ROOT, "assets", "ask", f"kb-{slug}.json"), json.dumps(k, ensure_ascii=False, separators=(",", ":")))
     print(f"{slug:10s} 知識庫 {len(k)} 則，常見問題錨點 {n[0]} 個")

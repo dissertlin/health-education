@@ -99,6 +99,7 @@
   .views b{color:var(--brand);font-weight:700}
   /* 瀏覽次數 end */
 </style>
+<link rel="stylesheet" href="../assets/ask/ask.css">
 </head>
 <body>
 <div class="wrap">
@@ -107,7 +108,7 @@
 <h1>認識心房顫動</h1>
 <p class="byline">心臟內科　林祐賸醫師</p>
 <p class="lead">這是 A5 衛教單張的詳細版。單張上每一個重點，這裡都展開說明 —— 為什麼會中風、抗凝血藥為什麼不能自己減量、亞洲人跟西方人哪裡不一樣、治療有哪些選擇。</p>
-<a class="tovoice" href="../patient-education-preview/af-intro/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a>
+<a class="tovoice" href="../patient-education-preview/af-intro/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a><a class="tovoice toask" href="#ask" hidden>想問林醫師</a>
 
 <div class="box key"><span class="t">先記住三件事</span>
 <ol style="margin:0">
@@ -416,22 +417,22 @@
 
 <h2 id="s12"><span class="num">12</span>常見問題</h2>
 
-<h3>我沒有感覺，可以不吃藥嗎？</h3>
+<h3 id="q1">我沒有感覺，可以不吃藥嗎？</h3>
 <p>不行。中風風險跟有沒有症狀無關，是看年齡和身體狀況算出來的。相當多的病人是中風之後才知道自己有心房顫動。</p>
 
-<h3>我的心跳現在正常了，可以停藥嗎？</h3>
+<h3 id="q2">我的心跳現在正常了，可以停藥嗎？</h3>
 <p>不可以自己停。心房顫動（尤其陣發性）本來就會來來去去，你「現在正常」不代表晚上不會發作。停不停藥要看中風風險分數，由醫師決定。</p>
 
-<h3>我有在吃阿斯匹靈，這樣夠嗎？</h3>
+<h3 id="q3">我有在吃阿斯匹靈，這樣夠嗎？</h3>
 <p>不夠。指引明確不建議單用阿斯匹靈預防心房顫動的中風 —— 有出血副作用，卻擋不住心房裡形成的血塊。</p>
 
-<h3>吃抗凝血藥會不會一撞就流血不止？</h3>
+<h3 id="q4">吃抗凝血藥會不會一撞就流血不止？</h3>
 <p>會比較容易瘀青、止血比較慢，這是真的。但比起中風造成的失能，對大多數人來說<b>利遠大於弊</b>，所以醫師才會建議吃。重點是知道哪些出血要就醫、撞到頭一定要說、以及不要自己亂調劑量。</p>
 
-<h3>電燒之後就痊癒了嗎？</h3>
+<h3 id="q5">電燒之後就痊癒了嗎？</h3>
 <p>電燒可以明顯改善症狀，但<b>可能復發，也可能需要第二次</b>，而且<b>不改變你的中風風險分數</b>。抗凝血藥能不能停仍然要另外評估。</p>
 
-<h3>可以運動嗎？</h3>
+<h3 id="q6">可以運動嗎？</h3>
 <p>可以，而且建議規律運動。強度請跟醫師討論。</p>
 
 <p class="totop"><a href="#toc" aria-label="回到目錄"><span>↑</span> 回目錄</a></p>
@@ -440,6 +441,26 @@
 <p class="t"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2a2.8 2.8 0 0 1-2.8 2.8H8.8L4 20.2V5.6a2.8 2.8 0 0 1 2.8-2.8h10.8a2.8 2.8 0 0 1 2.8 2.8z"/><path d="M12 7.2v6M9 10.2h6"/></svg>醫師的話</p>
 <p>心房顫動麻煩的地方，是它可能完全沒有感覺，但中風風險是實實在在的。我希望您和家人都能記住 <b>FAST</b> 這四個字，真的發生時每一分鐘都算數。抗凝血藥不是「血太濃」才吃，而是為了把中風機率壓下來，請固定時間吃、不要自己減量。咖啡、酒精和熬夜會讓它更容易發作，從這幾項開始調整就好。</p>
 </div>
+
+<!-- 想問林醫師 begin -->
+<section class="ask" id="ask" data-page="af-intro" hidden>
+<h2>想問林醫師</h2>
+<p>看完還有疑問，可以寫在這裡。我會挑選常見的問題回答，公開在這一頁，讓有同樣困擾的人也看得到；沒辦法逐一回覆，請見諒。</p>
+<div class="list"></div>
+<div class="sos"><b>這裡不是即時諮詢。</b>胸痛、喘不過氣、單側無力、說話不清、大量出血，請立刻打 119。要不要停藥或改藥，請直接問您的主治醫師。</div>
+<form novalidate>
+<label for="askq">您的問題</label>
+<textarea id="askq" rows="4" maxlength="300" aria-describedby="askh"></textarea>
+<p class="hint" id="askh">300 字以內。請不要寫姓名、電話、身分證字號或病歷號。</p>
+<div class="hp" aria-hidden="true"><label>網站<input type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="ck"><input type="checkbox"><span>我了解回答是一般衛教，不是個人診療；我的問題經醫師審核、修整後，可能公開在這一頁。</span></label>
+<div class="chk" role="alert" hidden></div>
+<button class="p">送出問題</button>
+<p class="msg" role="status"></p>
+</form>
+</section>
+<script src="../assets/ask/ask.js" defer></script>
+<!-- 想問林醫師 end -->
 
 <h2>單張下載</h2>
 <div class="sheet"><img src="af-basics.svg" alt="認識心房顫動 A5 病人衛教單張" loading="lazy"></div>

@@ -104,6 +104,7 @@
   .views b{color:var(--brand);font-weight:700}
   /* 瀏覽次數 end */
 </style>
+<link rel="stylesheet" href="../assets/ask/ask.css">
 </head>
 <body>
 <div class="wrap" id="top">
@@ -114,7 +115,7 @@
 <p class="byline">心臟內科　林祐賸醫師</p>
 <p class="lead">突然「心臟狂跳」、一分鐘一百五到兩百多下，又突然停下來——這很可能是心室上頻脈。<br>
 這一頁用白話說明它是什麼、為什麼會發作、發作當下該怎麼做，以及藥物與導管電燒怎麼選。</p>
-<a class="tovoice" href="../patient-education-preview/svt/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a>
+<a class="tovoice" href="../patient-education-preview/svt/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a><a class="tovoice toask" href="#ask" hidden>想問林醫師</a>
 
 <div class="toc">
   <h2>本頁內容</h2>
@@ -517,31 +518,31 @@
 <div class="totop"><a href="#top"><span>↑</span>回目錄</a></div>
 <h2 id="s10"><span class="num">10</span>常見問題</h2>
 
-<h3>心室上頻脈會不會要命？</h3>
+<h3 id="q1">心室上頻脈會不會要命？</h3>
 <p>絕大多數<b>不會</b>。心臟結構正常的人，即使跳到兩百下，通常也能撐住，只是很不舒服。<b>但有兩種情況要特別注意：</b>一是本身已有其他心臟病（如冠心病、心衰竭），心跳太快會讓病情惡化；二是有 <b>WPW 預激症候群</b>又合併心房顫動時，電流可能經旁路很快傳到心室，是少數可能危險的情況——這也是為什麼有 WPW 的人建議接受評估。</p>
 
-<h3>可以運動嗎？</h3>
+<h3 id="q2">可以運動嗎？</h3>
 <p>大部分人可以，而且規律運動對心臟有好處。原則是：<b>先讓醫師評估你是哪一型、發作時的表現如何</b>。如果曾經在運動中發作到昏倒，或有 WPW，醫師可能會建議先處理再恢復競技型或高強度運動。術後則依第 8 節，約一週後逐步恢復。</p>
 
-<h3>需要終身吃藥嗎？</h3>
+<h3 id="q3">需要終身吃藥嗎？</h3>
 <p>不一定。若選擇藥物控制，通常要持續服用才能維持效果；<b>若導管電燒成功，多數人術後不需要再吃心律藥</b>。但如果同時有高血壓、心臟病等其他問題，那些藥還是要繼續。是否停藥、何時停，一律由醫師依術後心電圖與追蹤狀況決定。</p>
 
-<h3>電燒之後還會復發嗎？</h3>
+<h3 id="q4">電燒之後還會復發嗎？</h3>
 <p>有可能，但機率不高。AVNRT 與典型心房撲動的長期成功率一般在 95% 以上。復發多發生在<b>術後前幾個月</b>，若再度出現同樣的「突然狂跳」，請回診做心電圖確認，必要時可以再做一次。</p>
 
-<h3>術後偶爾心悸，是不是失敗了？</h3>
+<h3 id="q5">術後偶爾心悸，是不是失敗了？</h3>
 <p>不一定。電燒後心臟需要時間修復，幾週內出現<b>短暫的心悸、偶發早期收縮（俗稱「漏拍」）、心跳比以前稍快</b>都相當常見，多半會慢慢平復。判斷關鍵是：<b>是不是和以前發作時一模一樣的感覺、持續很久、且突然開始突然結束</b>。若是，就要回診。</p>
 
-<h3>電燒會有輻射嗎？</h3>
+<h3 id="q6">電燒會有輻射嗎？</h3>
 <p>過程中會使用 X 光透視來看導管位置，所以有輻射暴露，但劑量受到嚴格控制。現在許多中心會搭配<b>三度空間立體定位系統</b>，能大幅減少甚至幾乎不用 X 光。若你正在懷孕或可能懷孕，<b>務必事先告知</b>。</p>
 
-<h3>懷孕時發作怎麼辦？</h3>
+<h3 id="q7">懷孕時發作怎麼辦？</h3>
 <p>懷孕確實比較容易誘發。處理原則一樣是<b>先做迷走神經刺激法</b>；需要用藥時，醫師會選擇對胎兒影響較小的藥物。電燒一般會盡量避開懷孕期間，若非做不可則會安排在第二孕期並採取減少輻射的措施。<b>懷孕期間有任何心悸，請同時讓心臟科與產科醫師知道。</b></p>
 
-<h3>智慧手錶測到的「心房顫動」準嗎？</h3>
+<h3 id="q8">智慧手錶測到的「心房顫動」準嗎？</h3>
 <p>可以當作提醒你就醫的線索，但<b>不能當作診斷</b>。手錶容易受到手腕晃動、配戴太鬆影響而誤判。最好的做法是：<b>當下錄一段心電圖並存檔</b>，回診時拿給醫師看。真正的診斷仍要靠正式的 12 導程心電圖或醫療級記錄器。</p>
 
-<h3>家人也會有嗎？需要檢查嗎？</h3>
+<h3 id="q9">家人也會有嗎？需要檢查嗎？</h3>
 <p>多數心室上頻脈<b>不是遺傳病</b>，家人不需要例行檢查。但如果家族中有人在年輕時猝死、或多位成員都有不明原因的心悸與昏倒，請主動告訴醫師，讓醫師判斷是否需要進一步評估。</p>
 
 <div class="totop"><a href="#top"><span>↑</span>回目錄</a></div>
@@ -550,6 +551,26 @@
 <p class="t"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2a2.8 2.8 0 0 1-2.8 2.8H8.8L4 20.2V5.6a2.8 2.8 0 0 1 2.8-2.8h10.8a2.8 2.8 0 0 1 2.8 2.8z"/><path d="M12 7.2v6M9 10.2h6"/></svg>醫師的話</p>
 <p>心室上頻脈發作起來很嚇人，但它<b>通常不致命</b>，這點請先放心。學會閉氣用力的動作，很多人可以自己把它停下來；如果停不下來，或合併胸痛、昏厥，就要立刻就醫。咖啡、提神飲料、熬夜和部分感冒藥是常見誘因，發作時把<b>時間和當下在做什麼記下來</b>，對診斷很有幫助。</p>
 </div>
+
+<!-- 想問林醫師 begin -->
+<section class="ask" id="ask" data-page="svt" hidden>
+<h2>想問林醫師</h2>
+<p>看完還有疑問，可以寫在這裡。我會挑選常見的問題回答，公開在這一頁，讓有同樣困擾的人也看得到；沒辦法逐一回覆，請見諒。</p>
+<div class="list"></div>
+<div class="sos"><b>這裡不是即時諮詢。</b>胸痛、喘不過氣、單側無力、說話不清、大量出血，請立刻打 119。要不要停藥或改藥，請直接問您的主治醫師。</div>
+<form novalidate>
+<label for="askq">您的問題</label>
+<textarea id="askq" rows="4" maxlength="300" aria-describedby="askh"></textarea>
+<p class="hint" id="askh">300 字以內。請不要寫姓名、電話、身分證字號或病歷號。</p>
+<div class="hp" aria-hidden="true"><label>網站<input type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="ck"><input type="checkbox"><span>我了解回答是一般衛教，不是個人診療；我的問題經醫師審核、修整後，可能公開在這一頁。</span></label>
+<div class="chk" role="alert" hidden></div>
+<button class="p">送出問題</button>
+<p class="msg" role="status"></p>
+</form>
+</section>
+<script src="../assets/ask/ask.js" defer></script>
+<!-- 想問林醫師 end -->
 
 <h2 id="s11"><span class="num">11</span>資料來源與使用說明</h2>
 

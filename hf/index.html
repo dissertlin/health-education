@@ -118,6 +118,7 @@
   .views b{color:var(--brand);font-weight:700}
   /* 瀏覽次數 end */
 </style>
+<link rel="stylesheet" href="../assets/ask/ask.css">
 </head>
 <body>
 <div class="wrap">
@@ -126,7 +127,7 @@
 <h1>認識心臟衰竭</h1>
 <p class="byline">心臟內科　林祐賸醫師</p>
 <p class="lead">這是 A5 衛教單張的詳細版。心臟衰竭到底是什麼、為什麼會喘會腫、現在有哪些治療、每天要量什麼、什麼時候要提早回醫院 —— 圖文一起說明。</p>
-<a class="tovoice" href="../patient-education-preview/hf/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a>
+<a class="tovoice" href="../patient-education-preview/hf/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a><a class="tovoice toask" href="#ask" hidden>想問林醫師</a>
 
 <div class="box key"><span class="t">先記住三件事</span>
 <ol style="margin:0">
@@ -453,22 +454,22 @@
 <p class="totop"><a href="#toc" aria-label="回到目錄"><span>↑</span> 回目錄</a></p>
 
 <h2 id="s11"><span class="num">11</span>常見問題</h2>
-<h3>心臟衰竭是不是快要死了？</h3>
+<h3 id="q1">心臟衰竭是不是快要死了？</h3>
 <p><b>不是。</b>「衰竭」這兩個字聽起來很嚇人，但它指的是<b>幫浦效率不夠</b>，不是心臟快停了。現在的藥物治療進步很多，好好配合的病人可以維持很好的生活品質。</p>
 
-<h3>心臟功能還會恢復嗎？</h3>
+<h3 id="q2">心臟功能還會恢復嗎？</h3>
 <p><b>有機會。</b>如果原因是可以處理的（心律不整、瓣膜問題、酒精、甲狀腺、缺血），處理後心臟功能常常可以改善，部分病人的 EF 甚至能回到正常範圍。<b>但即使恢復了，藥通常還是要繼續吃</b> —— 停掉可能再度惡化。</p>
 
-<h3>我覺得好多了，可以停藥嗎？</h3>
+<h3 id="q3">我覺得好多了，可以停藥嗎？</h3>
 <p>不行。你會好轉正是因為藥在作用。停不停、什麼時候減量，<b>必須由醫師評估</b>。</p>
 
-<h3>一定要完全不喝水嗎？</h3>
+<h3 id="q4">一定要完全不喝水嗎？</h3>
 <p>不是。<b>常規嚴格限水並沒有足夠證據支持</b>，主要用在嚴重心衰竭或低血鈉的病人。你的限制是多少，請直接問醫師，不要自己決定。</p>
 
-<h3>可以運動嗎？會不會太危險？</h3>
+<h3 id="q5">可以運動嗎？會不會太危險？</h3>
 <p>可以，而且應該。規律運動是<b>有實證的治療</b>。強度與方式請與醫師討論，最好能參加心臟復健。</p>
 
-<h3>需要告訴家人什麼？</h3>
+<h3 id="q6">需要告訴家人什麼？</h3>
 <p>告訴家人：你的診斷、在吃哪些藥、<b>每天要量體重</b>、以及看到你胸痛、喘不過氣、昏倒時要<b>打 119</b>。也讓家人知道體重快速增加是警訊。</p>
 
 <p class="totop"><a href="#toc" aria-label="回到目錄"><span>↑</span> 回目錄</a></p>
@@ -477,6 +478,26 @@
 <p class="t"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2a2.8 2.8 0 0 1-2.8 2.8H8.8L4 20.2V5.6a2.8 2.8 0 0 1 2.8-2.8h10.8a2.8 2.8 0 0 1 2.8 2.8z"/><path d="M12 7.2v6M9 10.2h6"/></svg>醫師的話</p>
 <p>心臟衰竭不是「心臟快停了」，而是一個<b>可以控制的慢性病</b>，現在的藥物比十年前進步很多。我最希望您做到的是<b>每天量體重</b>——三天增加兩公斤就是身體在積水，那是回診的訊號，比等到喘不過氣才來好太多。鹽要控制、水分依醫師建議，運動不是禁忌而是治療的一部分。也請家人知道什麼情況要打 119。</p>
 </div>
+
+<!-- 想問林醫師 begin -->
+<section class="ask" id="ask" data-page="hf" hidden>
+<h2>想問林醫師</h2>
+<p>看完還有疑問，可以寫在這裡。我會挑選常見的問題回答，公開在這一頁，讓有同樣困擾的人也看得到；沒辦法逐一回覆，請見諒。</p>
+<div class="list"></div>
+<div class="sos"><b>這裡不是即時諮詢。</b>胸痛、喘不過氣、單側無力、說話不清、大量出血，請立刻打 119。要不要停藥或改藥，請直接問您的主治醫師。</div>
+<form novalidate>
+<label for="askq">您的問題</label>
+<textarea id="askq" rows="4" maxlength="300" aria-describedby="askh"></textarea>
+<p class="hint" id="askh">300 字以內。請不要寫姓名、電話、身分證字號或病歷號。</p>
+<div class="hp" aria-hidden="true"><label>網站<input type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="ck"><input type="checkbox"><span>我了解回答是一般衛教，不是個人診療；我的問題經醫師審核、修整後，可能公開在這一頁。</span></label>
+<div class="chk" role="alert" hidden></div>
+<button class="p">送出問題</button>
+<p class="msg" role="status"></p>
+</form>
+</section>
+<script src="../assets/ask/ask.js" defer></script>
+<!-- 想問林醫師 end -->
 
 <h2>單張下載</h2>
 <div class="sheet"><img src="hf.svg" alt="認識心臟衰竭 A5 病人衛教單張" loading="lazy"></div>

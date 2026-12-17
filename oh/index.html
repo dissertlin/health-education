@@ -103,6 +103,7 @@
   .views b{color:var(--brand);font-weight:700}
   /* 瀏覽次數 end */
 </style>
+<link rel="stylesheet" href="../assets/ask/ask.css">
 </head>
 <body>
 <div class="wrap">
@@ -111,7 +112,7 @@
 <h1>姿態性低血壓｜起身不暈指南</h1>
 <p class="byline">心臟內科　林祐賸醫師</p>
 <p class="lead">這是 A5 衛教單張的詳細版。為什麼一站起來就暈、哪些藥會害你暈、怎麼量才知道、起身前可以做哪些小動作、還有一個很多人不知道的矛盾 —— 躺著的時候血壓反而可能太高。</p>
-<a class="tovoice" href="../patient-education-preview/oh/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a>
+<a class="tovoice" href="../patient-education-preview/oh/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a><a class="tovoice toask" href="#ask" hidden>想問林醫師</a>
 
 <div class="box key"><span class="t">先記住三件事</span>
 <ol style="margin:0">
@@ -345,19 +346,19 @@
 <p class="totop"><a href="#toc" aria-label="回到目錄"><span>↑</span> 回目錄</a></p>
 
 <h2 id="s12"><span class="num">12</span>常見問題</h2>
-<h3>我血壓這麼低，降血壓藥是不是該停了？</h3>
+<h3 id="q1">我血壓這麼低，降血壓藥是不是該停了？</h3>
 <p><b>不要自己停。</b>你量到的可能是站著的低血壓，但躺著或平常的血壓也許是高的。帶藥單回診，讓醫師判斷要調哪一顆、調多少。</p>
 
-<h3>是不是要多喝水多吃鹽就好？</h3>
+<h3 id="q2">是不是要多喝水多吃鹽就好？</h3>
 <p>對多數人有幫助，但<b>心衰竭、腎臟病、需要限水限鹽的人不能這樣做</b>。請先問醫師。</p>
 
-<h3>壓力襪一定要穿嗎？</h3>
+<h3 id="q3">壓力襪一定要穿嗎？</h3>
 <p>不是每個人都需要，但對症狀明顯的人幫助不小。重點是<b>要及大腿或及腰的才有效</b>，只到小腿的效果有限，而且要在<b>早上下床前就穿</b>。</p>
 
-<h3>頭暈一定是姿態性低血壓嗎？</h3>
+<h3 id="q4">頭暈一定是姿態性低血壓嗎？</h3>
 <p>不一定。內耳問題、貧血、心律不整、血糖過低、脫水都會頭暈。分辨的關鍵是<b>「是不是站起來才暈、躺下就好」</b>。不確定就請醫師評估。</p>
 
-<h3>這個會好嗎？</h3>
+<h3 id="q5">這個會好嗎？</h3>
 <p>如果是<b>藥物或脫水造成的，處理後常常可以明顯改善甚至消失</b>。如果是自律神經退化造成的，多半沒辦法完全根治，但用上面這些方法通常可以把症狀控制到不影響生活。</p>
 
 <p class="totop"><a href="#toc" aria-label="回到目錄"><span>↑</span> 回目錄</a></p>
@@ -366,6 +367,26 @@
 <p class="t"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2a2.8 2.8 0 0 1-2.8 2.8H8.8L4 20.2V5.6a2.8 2.8 0 0 1 2.8-2.8h10.8a2.8 2.8 0 0 1 2.8 2.8z"/><path d="M12 7.2v6M9 10.2h6"/></svg>醫師的話</p>
 <p>起身會暈，最怕的不是暈本身，而是<b>跌倒造成骨折</b>。請把慢慢起身變成習慣：躺著先坐起來、坐一下再站、站穩了再走。家裡浴室和夜間動線加裝扶手與小夜燈，是我最希望家屬幫忙做的一件事。很多時候問題出在藥，回診時請把所有在吃的藥（包含攝護腺用藥）一起帶來討論。</p>
 </div>
+
+<!-- 想問林醫師 begin -->
+<section class="ask" id="ask" data-page="oh" hidden>
+<h2>想問林醫師</h2>
+<p>看完還有疑問，可以寫在這裡。我會挑選常見的問題回答，公開在這一頁，讓有同樣困擾的人也看得到；沒辦法逐一回覆，請見諒。</p>
+<div class="list"></div>
+<div class="sos"><b>這裡不是即時諮詢。</b>胸痛、喘不過氣、單側無力、說話不清、大量出血，請立刻打 119。要不要停藥或改藥，請直接問您的主治醫師。</div>
+<form novalidate>
+<label for="askq">您的問題</label>
+<textarea id="askq" rows="4" maxlength="300" aria-describedby="askh"></textarea>
+<p class="hint" id="askh">300 字以內。請不要寫姓名、電話、身分證字號或病歷號。</p>
+<div class="hp" aria-hidden="true"><label>網站<input type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="ck"><input type="checkbox"><span>我了解回答是一般衛教，不是個人診療；我的問題經醫師審核、修整後，可能公開在這一頁。</span></label>
+<div class="chk" role="alert" hidden></div>
+<button class="p">送出問題</button>
+<p class="msg" role="status"></p>
+</form>
+</section>
+<script src="../assets/ask/ask.js" defer></script>
+<!-- 想問林醫師 end -->
 
 <h2>單張下載</h2>
 <div class="sheet"><img src="oh.svg" alt="姿態性低血壓 A5 病人衛教單張" loading="lazy"></div>

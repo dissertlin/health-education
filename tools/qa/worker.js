@@ -9,7 +9,12 @@
  */
 import { adminPage } from "./admin.js";
 
-const PAGES = { anticoag: "抗凝血藥與抗血小板藥", af: "心房顫動電燒手術" };
+const PAGES = {
+  mi: "心肌梗塞", angina: "心絞痛", cath: "心導管檢查與手術", "af-intro": "認識心房顫動",
+  "af-meds": "心房顫動用藥指南", anticoag: "抗凝血藥與抗血小板藥", af: "心房顫動電燒手術",
+  svt: "心室上頻脈", ep: "電生理檢查與電燒手術", brady: "心率過慢", pacemaker: "心臟節律器",
+  bp: "血壓控制", oh: "姿態性低血壓", dm: "第二型糖尿病", lipid: "膽固醇", hf: "心臟衰竭", gout: "痛風控制"
+};
 const MAX_Q = 300, MAX_A = 3000, DAY = 86400;
 const PER_IP = 5, PER_DAY = 100;          // 每人每日、全站每日的提問上限
 const SESSION = 7 * DAY, MIN_PW = 12;
