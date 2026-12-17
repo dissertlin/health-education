@@ -28,6 +28,11 @@
 管理頁 https://he-qa.dissertlin.workers.dev/admin
 密碼由醫師本人輸入，至少 12 個字元。只改網頁時不必重新部署，推送即可。
 
+## email 提醒
+
+`notify.gs` 放在醫師自己的 Google Apps Script（https://script.google.com ），每天早上 8 點左右檢查 `/pending`，
+有待審才寄信給自己。首次貼上後執行一次 `setup` 並授權；要停用就刪掉該專案的觸發條件。
+
 ## 限制與隱私
 
 - 每人每天 5 題、全站每天 100 題；登入 15 分鐘內錯 8 次就鎖定

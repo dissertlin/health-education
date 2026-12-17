@@ -2,6 +2,7 @@
  *
  *   GET  /q?p=主題        已公開的問答（公開）
  *   POST /ask             送出提問，一律進待審（公開）
+ *   GET  /pending         待審數量，只有數字（每日 email 提醒用，公開）
  *   GET  /admin           管理頁
  *   /admin/*              登入、列表、儲存、公開、收回、刪除（需登入）
  *
@@ -182,6 +183,8 @@ export default {
       if (url.pathname === "/ask" && req.method === "POST")
         return env.ADMIN_PASSWORD ? await ask(req, env) : fail("尚未開放", 503, cors(req, env));
       if (url.pathname === "/q" && req.method === "GET") return await list(url, req, env);
+      if (url.pathname === "/pending" && req.method === "GET")
+        return json(await env.DB.prepare("SELECT COUNT(*) AS n FROM qa WHERE status='pending'").first());
       return fail("找不到", 404);
     } catch (e) {
       console.error(e);
