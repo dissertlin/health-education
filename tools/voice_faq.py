@@ -48,7 +48,7 @@ def extract(slug, extra=None):
         if "資料來源" in title:
             continue
         if "常見問題" in title:                      # 逐題拆成問答
-            for q in re.finditer(r'<h3>(.*?)</h3>(.*?)(?=<h3>|<\w+ class="totop"|$)', body, re.S):
+            for q in re.finditer(r'<h3[^>]*>(.*?)</h3>(.*?)(?=<h3[ >]|<\w+ class="totop"|$)', body, re.S):
                 qt, ans = plain(q.group(1)), plain(q.group(2))
                 if qt and ans:
                     items.append({"q": qt, "a": ans, "k": keywords(qt, ans),

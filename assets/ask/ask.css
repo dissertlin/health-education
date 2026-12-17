@@ -1,0 +1,25 @@
+/* 想問林醫師：配色沿用各主題頁的色彩變數 */
+.ask{margin:2.2em 0;border-top:1px solid var(--line);padding-top:6px}
+.ask[hidden],.ask [hidden]{display:none!important}
+.ask .qa{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:13px 16px;margin:0 0 12px}
+.ask .qa .q{margin:0 0 8px;font-weight:700;overflow-wrap:anywhere}
+.ask .qa .a{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.ask .qa .by{margin:8px 0 0;font-size:.82rem;color:var(--sub)}
+.ask .sos{background:var(--redbg);border:1.5px solid var(--redline);border-radius:12px;padding:11px 15px;margin:14px 0}
+.ask label{display:block;font-weight:700;margin:14px 0 6px}
+.ask textarea{width:100%;font:inherit;line-height:1.7;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);resize:vertical}
+.ask .hint{margin:5px 0 0;font-size:.86rem;color:var(--sub)}
+.ask label.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.94rem}
+.ask .ck input{flex:0 0 auto;width:22px;height:22px;margin:2px 0 0;accent-color:var(--oktext)}
+.ask button{font:inherit;font-weight:700;min-height:46px;padding:9px 20px;border-radius:999px;border:1.5px solid var(--oktext);background:transparent;color:var(--oktext);cursor:pointer;margin:12px 8px 0 0}
+.ask button.p{background:var(--oktext);color:var(--card)}
+.ask button:disabled{opacity:.55;cursor:default}
+.ask button:focus-visible,.ask textarea:focus-visible,.ask input:focus-visible{outline:3px solid var(--oktext);outline-offset:2px}
+.ask .chk{border:1.5px solid var(--line);border-radius:12px;background:var(--okbg);padding:13px 16px;margin-top:14px}
+.ask .chk.sos{background:var(--redbg);border-color:var(--redline)}
+.ask .chk p{margin:0 0 8px}.ask .chk ul{margin:0;padding-left:1.2em}
+.ask .msg{margin:12px 0 0;min-height:1.7em}
+.ask .hp{position:absolute;left:-9999px}
+@media print{.ask form{display:none}}
+a.tovoice{vertical-align:top;min-height:48px}
+a.toask{margin-left:8px}.toask[hidden]{display:none}

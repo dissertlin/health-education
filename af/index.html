@@ -109,6 +109,7 @@
   .views b{color:var(--brand);font-weight:700}
   /* 瀏覽次數 end */
 </style>
+<link rel="stylesheet" href="../assets/ask/ask.css">
 </head>
 <body>
 <div class="wrap">
@@ -117,7 +118,7 @@
 <h1>心房顫動電燒手術</h1>
 <p class="byline">心臟內科　林祐賸醫師</p>
 <p class="lead">這是 A5 衛教單張的詳細版。手術怎麼做、成功率多少、兩種技術怎麼選、<b>在台灣要花多少錢</b>、有什麼風險、術後要注意什麼 —— 單張上放不下的，這裡都說明。</p>
-<a class="tovoice" href="../patient-education-preview/af/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a>
+<a class="tovoice" href="../patient-education-preview/af/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a><a class="tovoice toask" href="#ask" hidden>想問林醫師</a>
 
 <div class="box key"><span class="t">先記住三件事</span>
 <ol style="margin:0">
@@ -431,22 +432,22 @@
 
 <h2 id="s10"><span class="num">10</span>常見問題</h2>
 
-<h3>電燒是開刀嗎？會不會開胸？</h3>
+<h3 id="q1">電燒是開刀嗎？會不會開胸？</h3>
 <p>不會。導管從鼠蹊部的血管進去，不需要開胸、不需要在胸口留下傷口。</p>
 
-<h3>成功率 79%，那剩下的 21% 怎麼辦？</h3>
+<h3 id="q2">成功率 79%，那剩下的 21% 怎麼辦？</h3>
 <p>復發不代表失敗到底。可以再評估第二次手術，或改用藥物控制心跳，或加強危險因子控制。<b>第二次手術的成功率通常不差</b>，但要另外考量費用。</p>
 
-<h3>做完就可以停抗凝血藥了嗎？</h3>
+<h3 id="q3">做完就可以停抗凝血藥了嗎？</h3>
 <p>不行。請看上一節，這是最常被誤會的地方 —— 停不停藥看的是中風風險分數，不是心律。</p>
 
-<h3>脈衝場消融比較貴，是不是一定比較好？</h3>
+<h3 id="q4">脈衝場消融比較貴，是不是一定比較好？</h3>
 <p>不一定。PFA 在減少食道與膈神經熱傷害上有優勢、手術時間較短，但長期資料較短，而且它<b>沒有</b>納入第 4 節那個與藥物對照的成功率統合分析。適不適合要看你的臨床條件，不是看價格。</p>
 
-<h3>可以只做健保給付、完全不自費嗎？</h3>
+<h3 id="q5">可以只做健保給付、完全不自費嗎？</h3>
 <p>這要問你的醫院。不使用壓力感應導管在技術上可行，但目前壓力感應是射頻消融的標準配備，與消融品質和安全性有關。<b>請直接向手術團隊說明你的經濟考量</b>，讓他們一起評估可行的方案。</p>
 
-<h3>手術要住院幾天？</h3>
+<h3 id="q6">手術要住院幾天？</h3>
 <p>一般 3～4 天，實際依醫院流程與個人狀況而定。</p>
 
 <p class="totop"><a href="#toc" aria-label="回到目錄"><span>↑</span> 回目錄</a></p>
@@ -455,6 +456,26 @@
 <p class="t"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2a2.8 2.8 0 0 1-2.8 2.8H8.8L4 20.2V5.6a2.8 2.8 0 0 1 2.8-2.8h10.8a2.8 2.8 0 0 1 2.8 2.8z"/><path d="M12 7.2v6M9 10.2h6"/></svg>醫師的話</p>
 <p>要不要電燒沒有標準答案，取決於您的症狀有多困擾、心房顫動多久了、心房大小如何。它<b>不是一勞永逸</b>，有一部分人需要做第二次，這點我希望您在簽同意書之前就清楚。術後的體重控制、治療睡眠呼吸中止、少酒少熬夜，對降低復發的幫助並不輸給手術本身。</p>
 </div>
+
+<!-- 想問林醫師 begin -->
+<section class="ask" id="ask" data-page="af" hidden>
+<h2>想問林醫師</h2>
+<p>看完還有疑問，可以寫在這裡。我會挑選常見的問題回答，公開在這一頁，讓有同樣困擾的人也看得到；沒辦法逐一回覆，請見諒。</p>
+<div class="list"></div>
+<div class="sos"><b>這裡不是即時諮詢。</b>胸痛、喘不過氣、單側無力、說話不清、大量出血，請立刻打 119。要不要停藥或改藥，請直接問您的主治醫師。</div>
+<form novalidate>
+<label for="askq">您的問題</label>
+<textarea id="askq" rows="4" maxlength="300" aria-describedby="askh"></textarea>
+<p class="hint" id="askh">300 字以內。請不要寫姓名、電話、身分證字號或病歷號。</p>
+<div class="hp" aria-hidden="true"><label>網站<input type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="ck"><input type="checkbox"><span>我了解回答是一般衛教，不是個人診療；我的問題經醫師審核、修整後，可能公開在這一頁。</span></label>
+<div class="chk" role="alert" hidden></div>
+<button class="p">送出問題</button>
+<p class="msg" role="status"></p>
+</form>
+</section>
+<script src="../assets/ask/ask.js" defer></script>
+<!-- 想問林醫師 end -->
 
 <h2>單張下載</h2>
 <div class="sheet"><img src="af-ablation.svg" alt="心房顫動電燒手術 A5 病人資訊圖表" loading="lazy"></div>

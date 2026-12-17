@@ -115,6 +115,7 @@
   .views b{color:var(--brand);font-weight:700}
   /* 瀏覽次數 end */
 </style>
+<link rel="stylesheet" href="../assets/ask/ask.css">
 </head>
 <body>
 <div class="wrap" id="top">
@@ -122,7 +123,7 @@
 <h1>抗凝血藥與抗血小板藥</h1>
 <p class="byline">心臟內科　林祐賸醫師</p>
 <p class="lead">很多人叫它「血路藥」。它在幫你<b>防中風、防心肌梗塞</b>，代價是<b>比較容易流血</b>。這一頁說明怎麼吃、什麼時候要停、什麼時候該衝急診。</p>
-<a class="tovoice" href="../patient-education-preview/anticoag/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a>
+<a class="tovoice" href="../patient-education-preview/anticoag/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5L11 19z"/><path d="M15.4 8.6a4.8 4.8 0 0 1 0 6.8"/><path d="M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/></svg>聽語音版</a><a class="tovoice toask" href="#ask" hidden>想問林醫師</a>
 <div class="toc"><h2>本頁內容</h2><ol>
 <li><a href="#s1">我為什麼要吃？兩類藥差在哪？</a></li>
 <li><a href="#s2">台灣常見的藥有哪些？</a></li>
@@ -355,30 +356,50 @@
 </div><div class="totop"><a href="#top"><span>&#8593;</span>回目錄</a></div>
 <h2 id="s7"><span class="num">7</span>常見問題</h2>
 
-<h3>這個藥要吃一輩子嗎？</h3>
+<h3 id="q1">這個藥要吃一輩子嗎？</h3>
 <p>看原因。<b>心房顫動</b>多數需要長期吃，因為中風風險不會消失。<b>深部靜脈血栓</b>可能吃幾個月後評估停藥。<b>放支架</b>的雙重抗血小板通常吃滿一年後調整為單一用藥。<b>由醫師依你的情況決定，不要自己停。</b></p>
 
-<h3>會不會傷胃？要不要配胃藥？</h3>
+<h3 id="q2">會不會傷胃？要不要配胃藥？</h3>
 <p>Aspirin 與抗凝血藥都可能增加腸胃出血。<b>有胃潰瘍病史、年紀大、或同時吃兩種以上抗血栓藥的人，醫師常會加開胃藥保護。</b>如果吃了會胃痛、火燒心，請回診說，不要自己停藥。</p>
 
-<h3>可以喝酒嗎？</h3>
+<h3 id="q3">可以喝酒嗎？</h3>
 <p><b>少量、偶爾，而且要穩定。</b>大量飲酒會增加出血與跌倒風險，對吃 Warfarin 的人還會讓 INR 波動。<b>不建議把喝酒當日常。</b></p>
 
-<h3>可以運動嗎？</h3>
+<h3 id="q4">可以運動嗎？</h3>
 <p><b>可以，而且應該要。</b>建議<b>快走、游泳、騎車</b>這類不易撞擊的運動。<b>避免</b>拳擊、橄欖球、滑雪等容易撞到頭或身體的項目。騎腳踏車請戴安全帽。</p>
 
-<h3>可以打疫苗、做針灸、拔罐嗎？</h3>
+<h3 id="q5">可以打疫苗、做針灸、拔罐嗎？</h3>
 <p><b>疫苗可以打</b>，打完<b>壓久一點（約 5 分鐘）</b>即可。<b>針灸、拔罐、推拿前請先告知施術者</b>，並避免深層或大力的手法，以免形成血腫。</p>
 
-<h3>旅遊出國要注意什麼？</h3>
+<h3 id="q6">旅遊出國要注意什麼？</h3>
 <p><b>藥帶足、放隨身行李</b>（托運遺失就沒藥吃）。帶<b>英文病歷摘要或藥單</b>。長途飛行多走動、多喝水。<b>時差調整怎麼吃，出發前先問醫師或藥師。</b></p>
 
-<h3>我覺得自己沒症狀，可以停嗎？</h3>
+<h3 id="q7">我覺得自己沒症狀，可以停嗎？</h3>
 <p><b>不可以。</b>這類藥和止痛藥不同——<b>它沒有「有效的感覺」，它的效果是「沒有發生中風或梗塞」。</b>沒事正代表它在作用。</p><div class="totop"><a href="#top"><span>&#8593;</span>回目錄</a></div>
 <div class="drnote">
 <p class="t"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.4 14.2a2.8 2.8 0 0 1-2.8 2.8H8.8L4 20.2V5.6a2.8 2.8 0 0 1 2.8-2.8h10.8a2.8 2.8 0 0 1 2.8 2.8z"/><path d="M12 7.2v6M9 10.2h6"/></svg>醫師的話</p>
 <p>吃血路藥的人最常問我「可不可以先停幾天」。答案是：要停，必須由<b>開藥的醫師和執刀醫師一起決定</b>，自己停掉造成中風或支架阻塞的風險，往往比出血更嚴重。請隨身帶一張藥名清單，看牙、做大腸鏡、開刀前都主動告知。平常用軟毛牙刷、改用電動刮鬍刀、留意居家防跌，就能少掉很多麻煩。</p>
 </div>
+
+<!-- 想問林醫師 begin -->
+<section class="ask" id="ask" data-page="anticoag" hidden>
+<h2>想問林醫師</h2>
+<p>看完還有疑問，可以寫在這裡。我會挑選常見的問題回答，公開在這一頁，讓有同樣困擾的人也看得到；沒辦法逐一回覆，請見諒。</p>
+<div class="list"></div>
+<div class="sos"><b>這裡不是即時諮詢。</b>胸痛、喘不過氣、單側無力、說話不清、大量出血，請立刻打 119。要不要停藥或改藥，請直接問您的主治醫師。</div>
+<form novalidate>
+<label for="askq">您的問題</label>
+<textarea id="askq" rows="4" maxlength="300" aria-describedby="askh"></textarea>
+<p class="hint" id="askh">300 字以內。請不要寫姓名、電話、身分證字號或病歷號。</p>
+<div class="hp" aria-hidden="true"><label>網站<input type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="ck"><input type="checkbox"><span>我了解回答是一般衛教，不是個人診療；我的問題經醫師審核、修整後，可能公開在這一頁。</span></label>
+<div class="chk" role="alert" hidden></div>
+<button class="p">送出問題</button>
+<p class="msg" role="status"></p>
+</form>
+</section>
+<script src="../assets/ask/ask.js" defer></script>
+<!-- 想問林醫師 end -->
 
 <h2 id="s8"><span class="num">8</span>資料來源與使用說明</h2>
 

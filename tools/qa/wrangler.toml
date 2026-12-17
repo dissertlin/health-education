@@ -1,0 +1,13 @@
+# 在 tools/qa/ 目錄下使用；本機試用與正式上線步驟見 README.md
+name = "he-qa"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+
+[vars]
+ORIGINS = "https://dissertlin.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "he-qa"
+# 上線時執行 npx wrangler d1 create he-qa，把得到的 id 換到這裡（只是識別碼，不是金鑰）
+database_id = "00000000-0000-0000-0000-000000000000"
