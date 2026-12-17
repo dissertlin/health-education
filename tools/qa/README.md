@@ -20,15 +20,13 @@
 
 頁面 http://localhost:8778/af/#ask　管理頁 http://localhost:8787/admin
 
-## 上線
+## 部署
 
-    cd tools/qa
-    npx wrangler d1 create he-qa                  # 把 id 填進 wrangler.toml
-    npx wrangler d1 execute he-qa --remote --file schema.sql
-    npx wrangler deploy
-    npx wrangler secret put ADMIN_PASSWORD        # 由醫師本人輸入，至少 12 個字元
+    bash tools/qa/deploy.sh               # 登入、資料庫、部署、設定管理密碼；可重複執行
+    bash tools/qa/deploy.sh --password    # 只換管理密碼（舊的登入會立刻失效）
 
-然後推送網頁。換密碼：再執行一次最後一行，舊的登入會立刻失效。
+管理頁 https://he-qa.dissertlin.workers.dev/admin
+密碼由醫師本人輸入，至少 12 個字元。只改網頁時不必重新部署，推送即可。
 
 ## 限制與隱私
 
