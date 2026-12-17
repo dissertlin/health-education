@@ -54,6 +54,12 @@
   a.voice .go{margin-left:auto;white-space:nowrap;font-weight:700;color:var(--brand);font-size:.9rem}
   @media (max-width:520px){a.voice .go{display:none}}
   /* 語音版入口 end */
+  /* 想問林醫師說明：不是連結，用淡框線和上面的入口區分 */
+  .askinfo{display:flex;align-items:flex-start;gap:14px;margin-top:12px;padding:13px 17px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+  .askinfo .ico{font-size:1.7rem;line-height:1.1;flex:0 0 auto}
+  .askinfo b{display:block;font-size:1rem;color:var(--brand)}
+  .askinfo p{margin:2px 0 0;font-size:.86rem;color:var(--sub);line-height:1.6}
+  .askinfo p b{display:inline;font-size:inherit;color:var(--ink)}
   /* 統計連結 begin */
   .statlink{margin:.7em 0 0;font-size:.76rem}
   .statlink a{color:var(--sub);text-decoration:none;opacity:.75}
@@ -85,6 +91,15 @@
   <span class="go">前往 →</span>
 </a>
 <!-- 語音版入口 end -->
+<!-- 想問林醫師說明 begin -->
+<div class="askinfo">
+  <span class="ico" aria-hidden="true">💬</span>
+  <div>
+    <b>想問林醫師｜有疑問可以寫下來</b>
+    <p>點開下面任一主題，按標題下方的<b>「想問林醫師」</b>就能提問，不用註冊。我會挑選常見的問題回答，公開在該主題頁。這裡不是即時諮詢，<b>緊急狀況請打 119</b>。</p>
+  </div>
+</div>
+<!-- 想問林醫師說明 end -->
 <div class="cards">
 <a href="mi/"><img src="mi/mi.svg" alt="認識心肌梗塞縮圖"><h2>認識心肌梗塞</h2><p>症狀怎麼認、為什麼要立刻打 119、緊急心導管與支架、出院後的藥、多久能開車上班、心臟復健（附詳細版）</p></a>
 <a href="angina/"><img src="angina/angina.svg" alt="認識心絞痛縮圖"><h2>認識心絞痛</h2><p>為什麼會胸悶、要做哪些檢查、藥物與支架、舌下含片用法、目標數字（附詳細版）</p></a>
